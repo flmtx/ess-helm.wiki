@@ -1,5 +1,9 @@
 https://youtu.be/zSEi7MpU370?si=L49uJpaVBptqUVYn
 
+Install Portainer CE on your Kubernetes environment
+
+https://docs.portainer.io/start/install-ce/server/kubernetes/baremetal
+
 3,676 views  Mar 18, 2025  [#Kubernetes](https://www.youtube.com/hashtag/kubernetes) [#Portainer](https://www.youtube.com/hashtag/portainer)
 In this video, we set up Kubernetes from scratch and use Portainer to simplify its management with an intuitive web interface. You’ll see how to install Kubernetes, deploy Portainer, and then easily deploy applications, monitor workloads, and scale services across multiple nodes. We’ll also explore high availability by adding nodes to the cluster and distributing workloads seamlessly. 
 
