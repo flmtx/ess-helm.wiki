@@ -43,11 +43,21 @@ routes:
 8.8.4.4
 
 Apply the network plan - sudo netplan try
-Install K3s - sudo curl -sfL [https://get.k3s.io](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqazFhSTl5RmtFVjRiVmxNenZMYzdEOFQtTnlrZ3xBQ3Jtc0tuTWlTVm5uNF80WXRaWWVVaS1tbjZVZk5WbFZEY1VfTGRNc0lXaW13OGx1SkNJQmEtck1DZ053em9qWTFFeUF6MU5TcDd0eG5QVG5zdkFQclRoUDUwMWlsNWg4ZkxhNHVyQ3RScHFMV2gzU0hvSXZpNA&q=https%3A%2F%2Fget.k3s.io%2F&v=zSEi7MpU370) | sh -
+
+Install K3s - sudo curl -sfL [https://get.k3s.io]
+(https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqazFhSTl5RmtFVjRiVmxNenZMYzdEOFQtTnlrZ3xBQ3Jtc0tuTWlTVm5uNF80WXRaWWVVaS1tbjZVZk5WbFZEY1VfTGRNc0lXaW13OGx1SkNJQmEtck1DZ053em9qWTFFeUF6MU5TcDd0eG5QVG5zdkFQclRoUDUwMWlsNWg4ZkxhNHVyQ3RScHFMV2gzU0hvSXZpNA&q=https%3A%2F%2Fget.k3s.io%2F&v=zSEi7MpU370) | sh -
+
 Check the available Kubernetes nodes - sudo k3s kubectl get node
-Deploy Portainer - sudo kubectl apply -n portainer -f [https://downloads.portainer.io/ee-lts...](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbFFPQlptNmhsRnhMV0l2ZnFrNFMzbzBLUDBGQXxBQ3Jtc0trcHRSMm9ZakVDVkJrZnh4WldXV3dSOVhoeFlYckJkeHdLcWFXZXpRQkw5YnZnV0FiM0JkbkRmaVVqSVJJUXVNWkRSQWRjUUl6bEMyS0tOQlJOTk5YNVZEcndpdm92N0V6akhuVXk2QXc0RW5HbE1OUQ&q=https%3A%2F%2Fdownloads.portainer.io%2Fee-lts%2Fportainer.yaml&v=zSEi7MpU370)
+
+Deploy Portainer - sudo kubectl apply -n portainer -f [https://downloads.portainer.io/ee-lts...]
+(https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbFFPQlptNmhsRnhMV0l2ZnFrNFMzbzBLUDBGQXxBQ3Jtc0trcHRSMm9ZakVDVkJrZnh4WldXV3dSOVhoeFlYckJkeHdLcWFXZXpRQkw5YnZnV0FiM0JkbkRmaVVqSVJJUXVNWkRSQWRjUUl6bEMyS0tOQlJOTk5YNVZEcndpdm92N0V6akhuVXk2QXc0RW5HbE1OUQ&q=https%3A%2F%2Fdownloads.portainer.io%2Fee-lts%2Fportainer.yaml&v=zSEi7MpU370)
+
 Extract the Node token - sudo cat /var/lib/rancher/k3s/server/node-token
-Add an agent Node in the Cluster - curl -sfL [https://get.k3s.io](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbVZkTWdxYW55VXRjRkwzOGxFNGF3M0dzYmhNZ3xBQ3Jtc0tsMm1hNzdQSXZzUmZXYWxmXzRDekQtMGxvMFRhcXBlQjBaWV8wZDVUbEVRd0pjUlJYc0dPTnk5by1kam1Sclk2eHlXSU5JcHMtbjR2ZEppMEJmd0hNU1BkVnZ4NFFfYnBkcm9EUkpSdVBURkdraTZ3dw&q=https%3A%2F%2Fget.k3s.io%2F&v=zSEi7MpU370) | K3S_URL=https://myserver:6443 K3S_TOKEN=mynodetoken sh -
+
+Add an agent Node in the Cluster - curl -sfL [https://get.k3s.io]
+(https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbVZkTWdxYW55VXRjRkwzOGxFNGF3M0dzYmhNZ3xBQ3Jtc0tsMm1hNzdQSXZzUmZXYWxmXzRDekQtMGxvMFRhcXBlQjBaWV8wZDVUbEVRd0pjUlJYc0dPTnk5by1kam1Sclk2eHlXSU5JcHMtbjR2ZEppMEJmd0hNU1BkVnZ4NFFfYnBkcm9EUkpSdVBURkdraTZ3dw&q=https%3A%2F%2Fget.k3s.io%2F&v=zSEi7MpU370)
+
+ | K3S_URL=https://myserver:6443 K3S_TOKEN=mynodetoken sh -
 
 
 
