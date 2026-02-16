@@ -21,8 +21,8 @@ Timestamps
 [20:03](https://www.youtube.com/watch?v=zSEi7MpU370&t=1203s) - Scale up in Kubernetes
 
 Resources
-Portainer Website: [https://docs.portainer.io/](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbUJLQXpvNjFrdGNzbnZmMVFNUzBhbXlyT210d3xBQ3Jtc0tuSU85d2hkYm13LWlXSzJ3QnBObUxyRlNIUnFrSE05RXNBTVVPVnR2a0J5UXFVd3JPdWYwcnI3b1pHeU5sQUxYRzlJeDhKRTRjczQyNU1odkExM04zeG41bUlJWkZlTzJkV3M3NDdudVEwbDF1a3M3RQ&q=https%3A%2F%2Fdocs.portainer.io%2F&v=zSEi7MpU370)
-K3s Website: [https://k3s.io](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbGI5MUdESVFGSHYwbld1Ylc3eXpZOW00RVVTQXxBQ3Jtc0tuODRvS0EwV2llLXRGMV9ReEFYbGhkTFM0am52cXBJY19INTRoSG1KcDlMdkxQSV9RYVZQYW9HaS13TDh3MWxEMUJvc1hhUnZrcjJFbFNwTk53cXlRb015aHY2dEp6S3VxYWpST1N6QXN1T2VyNVlNdw&q=https%3A%2F%2Fk3s.io%2F&v=zSEi7MpU370)
+Portainer Website: [https://docs.portainer.io/](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbFd1VHhXTWQ2azdhVm1MdUNYaVJUQzdlNjUxd3xBQ3Jtc0trRXc0dG5PYzdXZGhWajFYazgwNGJhMHl2TDFhUGZRZmVlVlV5RThabFpsSHZ4MUw0SzdIX09QVHNzUWVZSVZ6ZkdsZGhXODFraWt4azd4WVk4eGFLMzNKSzhqTFhqc3ExS1JzdUk1QnZUQ2dpS3pPMA&q=https%3A%2F%2Fdocs.portainer.io%2F&v=zSEi7MpU370)
+K3s Website: [https://k3s.io](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbmFhVlNaaFVuanpiSlJ1NTY5R0tWbGFQOW9sZ3xBQ3Jtc0trb3B6UnYzVjd6SXB6R25xLXRZdFlfbTV5Q1Y2WEhNbzRwSWRNNm9mVU5ocnM0ZWpCdm1sLVNOWG1XSmQtUGdsOGQtU19qdE9oalVWYzlnMVcyVUdYWTYwQWdRcEdHcS1GbTdneExFbGxrLW5yWlJRSQ&q=https%3A%2F%2Fk3s.io%2F&v=zSEi7MpU370)
 
 Commands and Codes
 Update VM - sudo apt update && sudo apt upgrade -y
@@ -43,21 +43,8 @@ routes:
 8.8.4.4
 
 Apply the network plan - sudo netplan try
-
-Install K3s - sudo curl -sfL [https://get.k3s.io]
-(https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqazFhSTl5RmtFVjRiVmxNenZMYzdEOFQtTnlrZ3xBQ3Jtc0tuTWlTVm5uNF80WXRaWWVVaS1tbjZVZk5WbFZEY1VfTGRNc0lXaW13OGx1SkNJQmEtck1DZ053em9qWTFFeUF6MU5TcDd0eG5QVG5zdkFQclRoUDUwMWlsNWg4ZkxhNHVyQ3RScHFMV2gzU0hvSXZpNA&q=https%3A%2F%2Fget.k3s.io%2F&v=zSEi7MpU370) | sh -
-
+Install K3s - sudo curl -sfL [https://get.k3s.io](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqazdwU2pVcWNuQjdvMEI2eXA1Y3RoUmVVR29XQXxBQ3Jtc0tsNkpxekpkcENxQzhFSkg0MUdGUnZlc1hPTmRfbFNrM2xWV2lpS3lmSjRRSmtOTEtrY1p6aDlIUjVGWXhlZzRnZHFaN0VWVUxpNHZ5MWRiMHJxTjFYdnhMQ0R6eUlaV0luZTNGb28yTVJTRmtEYTNyQQ&q=https%3A%2F%2Fget.k3s.io%2F&v=zSEi7MpU370) | sh -
 Check the available Kubernetes nodes - sudo k3s kubectl get node
-
-Deploy Portainer - sudo kubectl apply -n portainer -f [https://downloads.portainer.io/ee-lts...]
-(https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbFFPQlptNmhsRnhMV0l2ZnFrNFMzbzBLUDBGQXxBQ3Jtc0trcHRSMm9ZakVDVkJrZnh4WldXV3dSOVhoeFlYckJkeHdLcWFXZXpRQkw5YnZnV0FiM0JkbkRmaVVqSVJJUXVNWkRSQWRjUUl6bEMyS0tOQlJOTk5YNVZEcndpdm92N0V6akhuVXk2QXc0RW5HbE1OUQ&q=https%3A%2F%2Fdownloads.portainer.io%2Fee-lts%2Fportainer.yaml&v=zSEi7MpU370)
-
+Deploy Portainer - sudo kubectl apply -n portainer -f [https://downloads.portainer.io/ee-lts...](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqblBRMEc2Z0c5MnlDcFZSRHlhVTFpQmNTblVkd3xBQ3Jtc0tsWlFMYnNtWUJPa1d0aGllRWVHRVpBZHRscFlZQlVkZnNYQWpDNEdoUWZjNldwcmdSOXg4OWRyalpZczRraGJiV3NHOWNzR1NOWktmXzBISE9jM1FfSWYtdnhvYm9DUmlacWNHY2hYR2hjV29MUFRWdw&q=https%3A%2F%2Fdownloads.portainer.io%2Fee-lts%2Fportainer.yaml&v=zSEi7MpU370)
 Extract the Node token - sudo cat /var/lib/rancher/k3s/server/node-token
-
-Add an agent Node in the Cluster - curl -sfL [https://get.k3s.io]
-(https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbVZkTWdxYW55VXRjRkwzOGxFNGF3M0dzYmhNZ3xBQ3Jtc0tsMm1hNzdQSXZzUmZXYWxmXzRDekQtMGxvMFRhcXBlQjBaWV8wZDVUbEVRd0pjUlJYc0dPTnk5by1kam1Sclk2eHlXSU5JcHMtbjR2ZEppMEJmd0hNU1BkVnZ4NFFfYnBkcm9EUkpSdVBURkdraTZ3dw&q=https%3A%2F%2Fget.k3s.io%2F&v=zSEi7MpU370)
-
- | K3S_URL=https://myserver:6443 K3S_TOKEN=mynodetoken sh -
-
-
-
+Add an agent Node in the Cluster - curl -sfL [https://get.k3s.io](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbTlVNVI1RVpHMC1IN1dUU182cnA2VUZsd2RHUXxBQ3Jtc0tsanJKTVllaklwdzJXR1pnNi1vY0JwX3NwQkVmX1h2c2tMMWg2bW9qN3l2dHBwWnd6RzJ4WWdhaDNLNTVqcEVuT1NLTDh5bFR2NHc5Q1o1RGpiODNwNTRGTVB6VFV1Uk5zZU1qYWJxWFBQLW42VDBmdw&q=https%3A%2F%2Fget.k3s.io%2F&v=zSEi7MpU370) | K3S_URL=https://myserver:6443 K3S_TOKEN=mynodetoken sh -
