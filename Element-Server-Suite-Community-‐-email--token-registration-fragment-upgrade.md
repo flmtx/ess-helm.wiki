@@ -42,5 +42,5 @@ matrixAuthenticationService:
             per_second: 0.0008
 
 2. run this command to add fragment:
-helm upgrade --install --namespace "ess" ess oci://ghcr.io/element-hq/ess-helm/matrix-stack -f ~/ess-config-values/hostnames.yaml matrix-authentication-service-additional-in-helm.yaml tls.yaml --wait
+helm upgrade --install --namespace "ess" ess oci://ghcr.io/element-hq/ess-helm/matrix-stack -f ~/ess-config-values/hostnames.yaml -f ~/ess-config-values/matrix-authentication-service-additional-in-helm.yaml -f ~/ess-config-values/tls.yaml --wait
 
