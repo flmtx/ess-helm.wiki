@@ -2,7 +2,9 @@ Each optional additional values file used needs to be prefixed with -f
 
 Use this upgrade syntax to require email + token to register for umchat
 
-1. add this to /home/maddog/ess-config-values/fragments.yaml
+1. Make sure KUBECONFIG K3s.yaml at /etc/rancher/k3s/k3s.yaml is pointing to server ip address in this case 192.168.1.200
+
+2. add this to /home/maddog/ess-config-values/matrix-authentication-service-additional-in-helm.yaml
 
 matrixAuthenticationService:
   additional:
@@ -41,6 +43,6 @@ matrixAuthenticationService:
             burst: 3
             per_second: 0.0008
 
-2. run this command to add fragment:
+3. run this command to add fragment:
 helm upgrade --install --namespace "ess" ess oci://ghcr.io/element-hq/ess-helm/matrix-stack -f ~/ess-config-values/hostnames.yaml -f ~/ess-config-values/matrix-authentication-service-additional-in-helm.yaml -f ~/ess-config-values/tls.yaml --wait
 
