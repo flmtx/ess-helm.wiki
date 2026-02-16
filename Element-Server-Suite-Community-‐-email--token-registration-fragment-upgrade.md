@@ -46,3 +46,5 @@ matrixAuthenticationService:
 3. run this command to add fragment:
 helm upgrade --install --namespace "ess" ess oci://ghcr.io/element-hq/ess-helm/matrix-stack -f ~/ess-config-values/hostnames.yaml -f ~/ess-config-values/matrix-authentication-service-additional-in-helm.yaml -f ~/ess-config-values/tls.yaml --wait
 
+See for how to access the Portainer GUI on the K3s umchat cluster
+
