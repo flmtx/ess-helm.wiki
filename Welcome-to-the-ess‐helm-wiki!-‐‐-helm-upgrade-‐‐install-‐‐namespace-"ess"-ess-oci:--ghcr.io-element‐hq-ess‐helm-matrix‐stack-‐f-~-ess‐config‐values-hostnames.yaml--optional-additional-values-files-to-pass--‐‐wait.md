@@ -1,3 +1,9 @@
+Each optional additional values file used needs to be prefixed with -f 
+
+Use this upgrade syntax to require email + token to register for umchat
+
+1. add this to /home/maddog/ess-config-values/fragments.yaml
+
 matrixAuthenticationService:
   additional:
     user-config.yaml:
@@ -34,3 +40,7 @@ matrixAuthenticationService:
           registration:
             burst: 3
             per_second: 0.0008
+
+2. run this command to add fragment:
+helm upgrade --install --namespace "ess" ess oci://ghcr.io/element-hq/ess-helm/matrix-stack -f ~/ess-config-values/hostnames.yaml <optional additional values files to pass> --wait
+
